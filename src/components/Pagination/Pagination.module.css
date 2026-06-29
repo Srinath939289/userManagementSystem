@@ -1,0 +1,26 @@
+.paginationSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+}
+
+.pageButton {
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.pageButton:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.pageStatus {
+  color: #334155;
+  font-weight: 600;
+}

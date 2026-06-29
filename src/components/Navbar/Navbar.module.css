@@ -1,0 +1,70 @@
+.navbar {
+  max-width: 1280px;
+  margin: 0 auto 24px;
+  padding: 24px 24px 18px;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.overline {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #2563eb;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.7rem, 2vw, 2.7rem);
+  color: #111827;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filterButton,
+.addButton {
+  padding: 12px 20px;
+  border-radius: 14px;
+  border: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.filterButton {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.filterButton:hover {
+  background: #dbeafe;
+}
+
+.addButton {
+  background: #2563eb;
+  color: #fff;
+}
+
+.addButton:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions {
+    justify-content: flex-start;
+  }
+}

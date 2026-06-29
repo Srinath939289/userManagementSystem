@@ -1,0 +1,32 @@
+.loaderShell {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 24px 45px rgba(15, 23, 42, 0.08);
+}
+
+.loader {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 6px solid rgba(37, 99, 235, 0.16);
+  border-top-color: #2563eb;
+  animation: spin 0.85s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+p {
+  margin: 0;
+  color: #475569;
+  font-size: 1rem;
+}

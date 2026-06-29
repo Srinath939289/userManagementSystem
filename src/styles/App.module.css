@@ -1,0 +1,102 @@
+.appShell {
+  min-height: 100vh;
+  padding: 24px;
+  background: #edf2f7;
+}
+
+.mainContent {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pageControls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pageSizeLabel {
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.pageSizeLabel select {
+  margin-left: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+}
+
+.notification {
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+  border-radius: 16px;
+  padding: 16px 20px;
+  width: fit-content;
+  box-shadow: 0 12px 22px rgba(15, 23, 42, 0.06);
+}
+
+.notificationError {
+  background: #fef2f2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.messageBox {
+  background: #fff7ed;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+.paginationSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+}
+
+.pageButton {
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.pageButton:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.pageStatus {
+  color: #334155;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .toolbar {
+    flex-direction: column;
+  }
+
+  .pageControls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
